@@ -188,10 +188,10 @@ AIMom/
 
 ## Important Notes
 
-- This is a supportive tool, not a replacement for professional therapy
-- Users are encouraged to seek professional help for serious mental health concerns
-- The AI is designed to be supportive but has limitations
-- Always include crisis helpline information in your deployment
+- AIMom is here to offer motherly support and advice
+- For serious concerns, please seek professional help
+- Remember, AIMom is an AI companion, not a replacement for human connection
+- In case of emergency, please contact appropriate local emergency services
 
 ## License
 

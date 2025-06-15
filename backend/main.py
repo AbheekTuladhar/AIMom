@@ -15,7 +15,7 @@ logger = logging.getLogger(__name__)
 # Create FastAPI application
 app = FastAPI(
     title="AIMom API",
-    description="AI-powered therapy assistant backend API",
+    description="AI-powered motherly companion backend API",
     version=settings.API_VERSION,
     docs_url="/docs",
     redoc_url="/redoc"

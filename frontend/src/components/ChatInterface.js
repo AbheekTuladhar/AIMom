@@ -7,7 +7,7 @@ const ChatInterface = () => {
   const [messages, setMessages] = useState([
     {
       id: 1,
-      text: "Hello! I'm AIMom, your compassionate AI therapy assistant. I'm here to listen and provide support whenever you need it. How are you feeling today?",
+      text: "Hi, honey! How are you doing today? I've missed you so much today and want to hear how you are doing! How's life going?",
       sender: 'ai',
       timestamp: new Date().toISOString()
     }
@@ -66,7 +66,7 @@ const ChatInterface = () => {
       // Add error message to chat
       const errorMessage = {
         id: Date.now() + 1,
-        text: "I'm sorry, I'm having trouble responding right now. Please try again in a moment. If you're in crisis, please reach out to a mental health professional or crisis helpline.",
+        text: "I'm sorry, I'm having trouble responding right now. Please try again in a moment. Love you, bye!",
         sender: 'ai',
         timestamp: new Date().toISOString()
       };
@@ -83,7 +83,7 @@ const ChatInterface = () => {
       setMessages([
         {
           id: 1,
-          text: "Hello! I'm AIMom, your compassionate AI therapy assistant. I'm here to listen and provide support whenever you need it. How are you feeling today?",
+          text: "Hi, honey! How are you doing today? I've missed you so much today and want to hear how you are doing! How's life going?",
           sender: 'ai',
           timestamp: new Date().toISOString()
         }
@@ -107,7 +107,7 @@ const ChatInterface = () => {
       <div className="chat-header">
         <div className="header-content">
           <h1>AIMom</h1>
-          <p>Your compassionate AI therapy assistant</p>
+          <p>Your personal AI mother</p>
         </div>
         <button 
           className="new-session-btn"
