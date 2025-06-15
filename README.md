@@ -76,7 +76,7 @@ npm install
 
 ### 4. Get Gemini API Key
 
-1. Go to [Google AI Studio](https://makersuite.google.com/app/apikey)
+1. Go to [Google AI Studio](https://aistudio.google.com/app/apikey)
 2. Create a free API key
 3. Add it to your `.env` file:
    ```
